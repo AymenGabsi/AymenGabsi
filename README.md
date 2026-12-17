@@ -13,7 +13,7 @@
 
 ### 🔮 About Me
 
-- 👨‍💻 Senior Software Engineer with **+5 years** of production experience
+- 👨‍💻 Senior Software Engineer with **+6 years** of production experience
 - 🏢 Domains : 🏦 Fintech · 🏥 Healthcare · 🛒 Retail · 🏭 Industrial
 - 🚀 Shipped: Real-time POS · Medical workflows · E-commerce integrations · AI applications
 - 🎨 Engineer who secretly paints · Creative who obsessively systematizes
